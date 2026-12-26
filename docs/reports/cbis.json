@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:25:49.277327+00:00",
+  "generated_at": "2026-12-26T05:41:14.970804+00:00",
   "components": {
     "hardware": {
       "operator_host": {
@@ -8,7 +8,7 @@
         "arch": "arm64",
         "python": "3.9.6",
         "cpu_count": 12,
-        "disk_free_gb": 31.32,
+        "disk_free_gb": 30.54,
         "disk_total_gb": 994.66
       },
       "vendor_infra": [
