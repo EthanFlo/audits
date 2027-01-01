@@ -1,7 +1,7 @@
 {
   "area": "Operations",
-  "generated_at": "2027-01-01T03:26:53.486101+00:00",
-  "chat_agent_healthy": true,
+  "generated_at": "2027-01-01T04:27:49.579321+00:00",
+  "chat_agent_healthy": false,
   "cloudflared_healthy": false,
   "routine_loop_healthy": false,
   "wave_loop_healthy": true,
